@@ -2,3 +2,4 @@ app
 ban
 cherr
 dragon fruits
+figs
